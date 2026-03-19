@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>即刻日报 | TI Daily Pulse</title>
+  <meta name="description" content="即刻日报：面向电商运营团队的 AI 每日决策助手，自动输出要点、风险与明日动作。" />
+  <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body>
+  <div class="bg-orb bg-orb-a"></div>
+  <div class="bg-orb bg-orb-b"></div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="logo">即刻日报 · TI Daily Pulse</div>
+      <nav>
+        <a href="../../index.html">返回官网</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero reveal">
+      <div class="container hero-grid">
+        <div>
+          <p class="tag">Flagship Product</p>
+          <h1>每天 5 分钟，<br/>锁定运营优先动作</h1>
+          <p class="sub">上传账号日报数据（CSV），系统自动输出「今日要点 / 风险雷达 / 明日动作」，帮助操盘手从“看数据”切换到“做决策”。</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#pricing">查看版本</a>
+            <a class="btn" href="../../index.html#contact">申请试用</a>
+          </div>
+        </div>
+        <div class="hero-note">
+          <p class="note-title">适用角色</p>
+          <ul>
+            <li>抖音 / 小红书 / 视频号 运营负责人</li>
+            <li>中小电商团队老板</li>
+            <li>代运营团队项目经理</li>
+          </ul>
+          <p class="note-foot">核心目标：降低复盘耗时，提升次日动作准确率。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container">
+        <h2>你将获得什么</h2>
+        <div class="split-3">
+          <article class="pillar">
+            <h3>今日要点</h3>
+            <p>自动提取增长、回落与异常指标，先看结论，再看数据来源。</p>
+          </article>
+          <article class="pillar">
+            <h3>风险雷达</h3>
+            <p>识别流量波动、转化异常、投放偏移，标注风险等级与影响面。</p>
+          </article>
+          <article class="pillar">
+            <h3>明日动作</h3>
+            <p>生成可执行动作清单，按优先级排序并附原因，减少团队沟通损耗。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt reveal">
+      <div class="container">
+        <h2>使用流程</h2>
+        <ol class="timeline">
+          <li><strong>Step 1</strong><span>上传平台导出的日报 CSV（支持多账号）。</span></li>
+          <li><strong>Step 2</strong><span>系统自动分析并生成结构化日报。</span></li>
+          <li><strong>Step 3</strong><span>团队直接确认明日动作并分配执行。</span></li>
+          <li><strong>Step 4</strong><span>次日回看结果，持续迭代运营策略。</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section reveal" id="pricing">
+      <div class="container">
+        <h2>版本与价格</h2>
+        <div class="price-list">
+          <article class="price-row">
+            <div>
+              <h3>体验版</h3>
+              <p>适合首次验证，快速感知产品价值。</p>
+            </div>
+            <p class="amount">¥9.9 / 7天</p>
+          </article>
+          <article class="price-row featured">
+            <div>
+              <h3>基础版</h3>
+              <p>适合个体操盘手，覆盖核心日报能力。</p>
+            </div>
+            <p class="amount">¥19.9 / 月</p>
+          </article>
+          <article class="price-row">
+            <div>
+              <h3>进阶版</h3>
+              <p>适合小团队，支持周报与优先支持。</p>
+            </div>
+            <p class="amount">¥49 / 月</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 Impossible Lab</div>
+  </footer>
+
+  <script>
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach((e)=>{ if(e.isIntersecting){ e.target.classList.add("show"); }});
+    }, {threshold: 0.15});
+    document.querySelectorAll(".reveal").forEach((el)=>io.observe(el));
+  </script>
+</body>
+</html>

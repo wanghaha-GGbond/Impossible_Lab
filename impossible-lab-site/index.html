@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impossible Lab | AI增强效率，人机协作系统</title>
+  <meta name="description" content="Impossible Lab：构建可落地的 AI 人机协作产品，帮助团队把数据变成动作。" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb bg-orb-a"></div>
+  <div class="bg-orb bg-orb-b"></div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="logo">Impossible Lab</div>
+      <nav>
+        <a href="#about">我们是谁</a>
+        <a href="#capability">能力</a>
+        <a href="#roadmap">路线图</a>
+        <a href="#products">产品</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero reveal" id="about">
+      <div class="container hero-grid">
+        <div>
+          <p class="tag">AI + Web3 Collaboration</p>
+          <h1>把复杂运营流程，<br/>变成可执行动作</h1>
+          <p class="sub">Impossible Lab 专注 AI 驱动的人机协作系统。我们把分散的数据、内容和决策整合为稳定工作流，让团队每天都知道“现在做什么，为什么做”。</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#products">查看产品</a>
+            <a class="btn" href="#contact">联系合作</a>
+          </div>
+        </div>
+        <div class="hero-note">
+          <p class="note-title">正在落地</p>
+          <ul>
+            <li>电商运营日决策系统</li>
+            <li>内容与投放复盘自动化</li>
+            <li>团队动作优先级引擎</li>
+          </ul>
+          <p class="note-foot">目标：让“会分析的人”变成“每天都可复制的系统”。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="capability" class="section reveal">
+      <div class="container">
+        <h2>核心能力</h2>
+        <div class="split-3">
+          <article class="pillar">
+            <h3>AI效率增强</h3>
+            <p>将手工汇总、分析、复盘流程标准化，减少重复劳动，把时间留给策略动作。</p>
+          </article>
+          <article class="pillar">
+            <h3>人机协作工作流</h3>
+            <p>以人为中枢，AI 负责提炼信号和建议动作，形成可持续执行的团队节奏。</p>
+          </article>
+          <article class="pillar">
+            <h3>可验证迭代机制</h3>
+            <p>每次动作都能回看结果，持续优化提示词、规则和策略模板。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap" class="section alt reveal">
+      <div class="container">
+        <h2>12个月路线</h2>
+        <ol class="timeline">
+          <li><strong>M1-M3</strong><span>即刻日报完成核心场景验证，形成可复用模板。</span></li>
+          <li><strong>M4-M6</strong><span>扩展到行业化版本，搭建增长与交付闭环。</span></li>
+          <li><strong>M7-M9</strong><span>上线 AI + Web3 协作原型，沉淀贡献与协作机制。</span></li>
+          <li><strong>M10-M12</strong><span>品牌系统化，推动规模化合作与生态共创。</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="products" class="section reveal">
+      <div class="container">
+        <h2>产品更新</h2>
+        <div class="product-stream">
+          <article class="product-item">
+            <div>
+              <p class="product-label">Flagship</p>
+              <h3>即刻日报 · TI Daily Pulse</h3>
+              <p>自动生成「今日要点 / 风险雷达 / 明日动作」，面向抖音/小红书/视频号电商运营团队。</p>
+            </div>
+            <a class="btn" href="./products/immediate-daily/index.html">查看产品详情</a>
+          </article>
+          <article class="product-item">
+            <div>
+              <p class="product-label">In Progress</p>
+              <h3>多账号协同中枢</h3>
+              <p>跨账号数据合并、异常追踪、角色分工提醒，提升小团队协同效率。</p>
+            </div>
+            <span class="status">2026 Q2 内测</span>
+          </article>
+          <article class="product-item">
+            <div>
+              <p class="product-label">Open Collaboration</p>
+              <h3>行业共创计划</h3>
+              <p>欢迎品牌方、服务商、操盘手共创场景模板，联合打造行业标准化工作流。</p>
+            </div>
+            <a class="btn" href="#contact">发起合作</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt reveal">
+      <div class="container">
+        <h2>联系合作</h2>
+        <p>邮箱：hello@impossiblelab.ai（示例）</p>
+        <p>飞书 / 微信：可替换为真实联系方式</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 Impossible Lab. All rights reserved.</div>
+  </footer>
+
+  <script>
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach((e)=>{ if(e.isIntersecting){ e.target.classList.add("show"); }});
+    }, {threshold: 0.15});
+    document.querySelectorAll(".reveal").forEach((el)=>io.observe(el));
+  </script>
+</body>
+</html>
