@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Whatever | 附近去处决策器</title>
+  <meta name="description" content="Whatever：多 Agent 本地生活决策产品，只需输入心情和预算即可获得可解释的随机目的地。" />
+  <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body>
+  <div class="bg-orb bg-orb-a"></div>
+  <div class="bg-orb bg-orb-b"></div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="logo">Whatever · 附近去处决策器</div>
+      <nav><a href="../../index.html">返回官网</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero reveal">
+      <div class="container hero-grid">
+        <div>
+          <p class="tag">Product 03</p>
+          <h1>说一句需求，<br/>直接决定去哪里</h1>
+          <p class="sub">Whatever 面向“选择困难”场景：用户输入心情、预算、通勤方式后，系统自动检索附近候选、做风险评审，并在 TopN 内进行约束随机，给出可执行目的地。</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#flow">查看流程</a>
+            <a class="btn" href="../../index.html#contact">加入内测</a>
+          </div>
+        </div>
+        <div class="hero-note">
+          <p class="note-title">MVP 目标</p>
+          <ul>
+            <li>30 秒内完成一次去哪决策</li>
+            <li>输入需求 → Top5 候选 → 抓阄选点</li>
+            <li>到店反馈驱动偏好学习</li>
+          </ul>
+          <p class="note-foot">核心价值：减少搜索和纠结成本，同时保留探索感。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="flow">
+      <div class="container">
+        <h2>决策流程</h2>
+        <ol class="timeline">
+          <li><strong>Step 1</strong><span>用户输入自然语言需求并授权定位。</span></li>
+          <li><strong>Step 2</strong><span>Preference + Retrieval Agent 解析约束并检索 POI。</span></li>
+          <li><strong>Step 3</strong><span>Review + Critic Agent 生成摘要与风险降权。</span></li>
+          <li><strong>Step 4</strong><span>Selector 在 TopN 内约束随机拍板并返回导航结果。</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section alt reveal">
+      <div class="container">
+        <h2>核心能力</h2>
+        <div class="split-3">
+          <article class="pillar">
+            <h3>可解释推荐</h3>
+            <p>不仅给结果，还解释“为什么是它”，帮助用户快速建立信任。</p>
+          </article>
+          <article class="pillar">
+            <h3>约束随机</h3>
+            <p>避免纯随机翻车，在预算、距离、营业状态等条件内进行抽选。</p>
+          </article>
+          <article class="pillar">
+            <h3>反馈学习</h3>
+            <p>通过“是否到店/满意度/花费”持续更新个人偏好，提高下次命中率。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container">© 2026 Impossible Lab</div></footer>
+  <script>
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach((e)=>{ if(e.isIntersecting){ e.target.classList.add("show"); }});
+    }, {threshold: 0.15});
+    document.querySelectorAll(".reveal").forEach((el)=>io.observe(el));
+  </script>
+</body>
+</html>

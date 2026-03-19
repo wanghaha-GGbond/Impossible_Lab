@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>幻灵纪元 | New_Age</title>
+  <meta name="description" content="幻灵纪元（New_Age）：AI角色养成游戏项目，融合规则系统与叙事生成，支持多世界成长体验。" />
+  <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body>
+  <div class="bg-orb bg-orb-a"></div>
+  <div class="bg-orb bg-orb-b"></div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="logo">幻灵纪元 · New_Age</div>
+      <nav><a href="../../index.html">返回官网</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero reveal">
+      <div class="container hero-grid">
+        <div>
+          <p class="tag">Product 02</p>
+          <h1>一个可以长期成长的<br/>AI 角色养成世界</h1>
+          <p class="sub">幻灵纪元是一个“规则裁决 + AI 演绎”的角色养成引擎。玩家通过自然语言创建角色，进入不同题材世界，在事件、关系和代价中推进成长。</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#modules">查看模块</a>
+            <a class="btn" href="../../index.html#contact">合作交流</a>
+          </div>
+        </div>
+        <div class="hero-note">
+          <p class="note-title">项目状态</p>
+          <ul>
+            <li>前端 UI：Streamlit 原型</li>
+            <li>后端 API：FastAPI 骨架</li>
+            <li>客户端扩展：Unity 结构模板</li>
+          </ul>
+          <p class="note-foot">当前目标：先完成最小闭环，再扩展世界与事件包。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="modules">
+      <div class="container">
+        <h2>核心体验</h2>
+        <div class="split-3">
+          <article class="pillar">
+            <h3>角色生成</h3>
+            <p>用自然语言输入外貌、性格与愿望，生成结构化角色卡并支持立绘生成。</p>
+          </article>
+          <article class="pillar">
+            <h3>多世界成长</h3>
+            <p>角色可进入魔法、校园、奇幻、机械等不同世界，形成独立成长轨迹。</p>
+          </article>
+          <article class="pillar">
+            <h3>规则 + AI 双引擎</h3>
+            <p>规则系统负责公平与后果，AI 负责叙事表现，兼顾可控性与沉浸感。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt reveal">
+      <div class="container">
+        <h2>近期路线</h2>
+        <ol class="timeline">
+          <li><strong>Phase 1</strong><span>打通角色创建、世界选择、首日事件闭环。</span></li>
+          <li><strong>Phase 2</strong><span>完善长期记忆、关系系统与失败代价机制。</span></li>
+          <li><strong>Phase 3</strong><span>沉淀可复用世界模板与内容扩展引擎。</span></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container">© 2026 Impossible Lab</div></footer>
+  <script>
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach((e)=>{ if(e.isIntersecting){ e.target.classList.add("show"); }});
+    }, {threshold: 0.15});
+    document.querySelectorAll(".reveal").forEach((el)=>io.observe(el));
+  </script>
+</body>
+</html>
